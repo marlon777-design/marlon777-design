@@ -1,63 +1,25 @@
 <p align="center">
-  <img src="./assets/banner.gif" alt="Astronauta programando: Marlon Palacios, Desarrollador Full Stack" width="100%">
+  <img src="./assets/banner.gif" width="720" alt="Astronauta programando: Marlon Palacios, Desarrollador Full Stack">
 </p>
+
+<img src="./assets/sobre-mi.svg" width="100%" alt="Marlon, aprendiz de ADSO en el SENA. Backend con Django y Express, web con React y Next.js, móvil con Flutter.">
+
+<img src="./assets/t-proyectos.svg" width="100%" alt="Proyectos">
 
 <p align="center">
-  <b>Backend · Web · Móvil</b> — aprendiz de Análisis y Desarrollo de Software (ADSO) en el SENA, Colombia
+  <a href="https://github.com/marlon777-design/NORTH"><img src="./assets/p-north.svg" width="49%" alt="NORTH: tienda con galería 3D y app móvil"></a>
+  <a href="https://github.com/marlon777-design/npm-audit"><img src="./assets/p-iglesias.svg" width="49%" alt="Sistema de gestión para iglesias con Django y Firebase"></a>
+  <br>
+  <a href="https://github.com/marlon777-design/Portafolio"><img src="./assets/p-portafolio.svg" width="49%" alt="Mi portafolio web"></a>
+  <img src="./assets/p-tecnocorte.svg" width="49%" alt="TECNOCORTE: app de turnos, en desarrollo">
 </p>
 
-## `>_ whoami`
+<img src="./assets/stack.svg" width="100%" alt="Stack: Python, Django, Node.js, Express, React, Next.js, Flutter, Dart, MySQL, SQLite, MongoDB, Git, Docker">
 
-<img align="right" src="./assets/astro.png" width="260" alt="Astronauta en pixel art">
-
-```python
-class Marlon:
-    base      = "Antioquia, Colombia"
-    estudio   = "ADSO · SENA"
-    backend   = ["Django", "DRF", "Express"]
-    frontend  = ["React", "Next.js"]
-    movil     = ["Flutter", "Dart"]
-    datos     = ["MySQL", "SQLite", "MongoDB"]
-
-    def filosofia(self):
-        return "Si te rindes hoy, ¿para qué sirve el esfuerzo de ayer?"
-```
-
-<br clear="right">
-
-## `>_ ls proyectos/`
-
-| Proyecto | De qué trata | Estado |
-|---|---|---|
-| **TECNOCORTE** | Gestión de turnos para peluquerías y barberías en Colombia | En desarrollo |
-| **Prendas 3D para NORTE** | Ropa modelada en Blender con Python para una tienda | En desarrollo |
-
-## `>_ stack`
-
-| Área | Herramientas |
-|---|---|
-| **Backend** | <img src="https://skillicons.dev/icons?i=python,django,nodejs,express" height="40" alt="Python, Django, Node.js, Express"> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind" height="40" alt="HTML, CSS, JavaScript, React, Next.js, Bootstrap, Tailwind"> |
-| **Móvil** | <img src="https://skillicons.dev/icons?i=flutter,dart" height="40" alt="Flutter, Dart"> |
-| **Datos** | <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" height="40" alt="MySQL, SQLite, MongoDB"> |
-| **Herramientas** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode" height="40" alt="Git, GitHub, Docker, Postman, Figma, VS Code"> |
-
-**Cómo trabajo:** requisitos con IEEE 830, diseño con UML y MVC, entregas con Scrum y pruebas.
-
-## `>_ contacto`
-
-<p>
-  <a href="https://github.com/marlon777-design"><img src="https://img.shields.io/badge/GitHub-marlon777--design-E11D48?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub"></a>
-  <!-- Cuando tengas tus datos reales, quita las marcas de comentario:
-  <a href="https://www.linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-Conectar-E11D48?style=for-the-badge&labelColor=0D1117" alt="LinkedIn"></a>
-  <a href="mailto:TU-CORREO@gmail.com"><img src="https://img.shields.io/badge/Correo-Escríbeme-E11D48?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Correo"></a>
-  -->
-</p>
-
-## `>_ git log`
+<img src="./assets/t-actividad.svg" width="100%" alt="Actividad">
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marlon777-design&bg_color=0D1117&color=C9D1D9&line=E11D48&point=E6EDF3&area=true&area_color=881337&hide_border=true&radius=8&custom_title=Mis%20contribuciones" width="100%" alt="Gráfica de contribuciones">
+  <img src="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/actividad.svg" width="100%" alt="Mis contribuciones del último año">
 </p>
 
 <p align="center">
