@@ -20,9 +20,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/breakout-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/breakout-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/breakout-contribution-graph-dark.svg" width="100%" alt="Breakout rompiendo mis contribuciones">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/galaga-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/galaga-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/galaga-contribution-graph-dark.svg" width="100%" alt="Galaga disparando a mis contribuciones">
   </picture>
 </p>
 
