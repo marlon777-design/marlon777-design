@@ -19,7 +19,11 @@
 <img src="./assets/t-actividad.svg" width="100%" alt="Actividad">
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/actividad.svg" width="100%" alt="Mis contribuciones del último año">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/breakout-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/breakout-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/breakout-contribution-graph-dark.svg" width="100%" alt="Breakout rompiendo mis contribuciones">
+  </picture>
 </p>
 
 <p align="center">
