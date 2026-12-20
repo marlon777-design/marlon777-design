@@ -8,13 +8,13 @@
 
 <p align="center">
   <a href="https://github.com/marlon777-design/NORTH"><img src="./assets/p-north.svg" width="49%" alt="NORTH: tienda con galería 3D y app móvil"></a>
-  <a href="https://github.com/marlon777-design/npm-audit"><img src="./assets/p-iglesias.svg" width="49%" alt="Sistema de gestión para iglesias con Django y Firebase"></a>
+  <a href="https://github.com/jmorenoyepes-ai/Numis"><img src="./assets/p-numis.svg" width="49%" alt="Numis: app de finanzas personales"></a>
   <br>
   <a href="https://github.com/marlon777-design/Portafolio"><img src="./assets/p-portafolio.svg" width="49%" alt="Mi portafolio web"></a>
-  <img src="./assets/p-tecnocorte.svg" width="49%" alt="TECNOCORTE: app de turnos, en desarrollo">
+  <a href="https://tecno-corte-proyecto.vercel.app/"><img src="./assets/p-tecnocorte.svg" width="49%" alt="TECNOCORTE: landing de la app de turnos para barberías"></a>
 </p>
 
-<img src="./assets/stack.svg" width="100%" alt="Stack: Python, Django, Node.js, Express, React, Next.js, Flutter, Dart, MySQL, SQLite, MongoDB, Git, Docker">
+<img src="./assets/stack.svg" width="100%" alt="Stack: Python, Django, Django REST Framework, Node.js, Express, Swagger, SQL, MySQL, SQLite, MongoDB, Mongoose, HTML, CSS, JavaScript, React, Next.js, Bootstrap, EJS, Flutter, Dart, Git, GitHub, Docker, Postman, Figma, DBeaver, MySQL Workbench, phpMyAdmin">
 
 <img src="./assets/t-actividad.svg" width="100%" alt="Actividad">
 
