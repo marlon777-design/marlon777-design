@@ -16,11 +16,11 @@ def dibujar(v, total):
         for i, n in enumerate(v))
     t = "font-family='ui-monospace,Consolas,Menlo,monospace'"
     return (f"<svg xmlns='http://www.w3.org/2000/svg' width='862' height='222' viewBox='0 0 862 222'>"
-            f"<rect x='1' y='1' width='860' height='220' rx='4' fill='#0E1117' stroke='#30363D' stroke-width='2'/>"
+            f"<path d='M13 1H849v6h6v6h6V209h-6v6h-6v6H13v-6h-6v-6h-6V13h6v-6h6z' fill='#0E1117' stroke='#30363D' stroke-width='2'/>"
             f"<text x='22' y='36' fill='#E4E8F0' font-size='16' {t}>{total} contribuciones en el último año</text>"
             f"{barras}<text x='22' y='210' fill='#7D8799' font-size='12' {t}>hace un año</text>"
             f"<text x='838' y='210' fill='#7D8799' font-size='12' text-anchor='end' {t}>hoy</text></svg>")
 
 if __name__ == "__main__":
     os.makedirs("dist", exist_ok=True)
-    open("dist/actividad.svg", "w").write(dibujar(*semanas()))
+    open("dist/actividad.svg", "w", encoding="utf-8").write(dibujar(*semanas()))
