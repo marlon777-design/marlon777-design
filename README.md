@@ -2,7 +2,7 @@
   <img src="./assets/banner.gif" width="720" alt="Astronauta programando: Marlon Palacios, Desarrollador Full Stack">
 </p>
 
-<img src="./assets/sobre-mi.svg" width="100%" alt="Marlon, aprendiz de ADSO en el SENA. Backend con Django y Express, web con React y Next.js, móvil con Flutter.">
+<img src="./assets/sobre-mi.svg" width="100%" alt="Marlon, desarrollador Full Stack. Estudios: ADSO, SENA. Backend con Django y Express, web con React y Next.js, móvil con Flutter.">
 
 <img src="./assets/t-proyectos.svg" width="100%" alt="Proyectos">
 
