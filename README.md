@@ -16,8 +16,6 @@
 
 <img src="./assets/stack.svg" width="100%" alt="Stack: Python, Django, Django REST Framework, Node.js, Express, Swagger, SQL, MySQL, SQLite, MongoDB, Mongoose, HTML, CSS, JavaScript, React, Next.js, Bootstrap, EJS, Flutter, Dart, Git, GitHub, Docker, Postman, Figma, DBeaver, MySQL Workbench, phpMyAdmin">
 
-<img src="./assets/t-actividad.svg" width="100%" alt="Actividad">
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marlon777-design/marlon777-design/output/galaga-contribution-graph-dark.svg">
